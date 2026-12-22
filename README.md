@@ -128,7 +128,7 @@ Se entrenaron **23 configuraciones**, cambiando un solo hiperparámetro cada vez
 | Configuración | Pérdida | Analogías acertadas |
 |---|---:|:---:|
 | **base** (2, 32, 100, 0.01, 256) | 2.623 | 3/4 |
-| ventana 1 | 2.272 | 2/4 |
+| ventana 1 | 2.272 | 1/4 |
 | ventana 4 | 2.848 | 3/4 |
 | dimensión 4 | 3.915 | 0/4 |
 | dimensión 16 | 2.658 | 1/4 |
@@ -147,7 +147,7 @@ La pérdida no es comparable entre ventanas distintas, porque cambia el conjunto
 1. **La configuración base acierta 3 de las 4 analogías.** `parís : francia :: madrid : ?` no la acierta ninguna de las 23 configuraciones: en el corpus `parís` y `francia` solo aparecen juntas en una frase.
 2. **Si el modelo hace pocas actualizaciones o demasiado pequeñas, no llega a aprender.** Con 10 épocas, `lr = 0.001` o `batch 1024` los resultados son palabras sin relación y empeora la pérdida.
 3. **Si se entrena de más o con un paso demasiado grande, tampoco mejora.** De 100 a 300 épocas la pérdida apenas cambia, y con `lr = 0.1` sube a 3.20.
-4. **Si la ventana es 1, solo se ven los vecinos inmediatos y los resultados empeoran.** Tiene la pérdida más baja, pero acierta 2 analogías en vez de 3. Con ventana 3 o más aparece `españa` entre los vecinos de `parís`; no hay mejora clara de 3 a 6 porque las frases miden 4.6 palabras de media.
+4. **Si la ventana es 1, solo se ven los vecinos inmediatos y los resultados empeoran.** Tiene la pérdida más baja, pero solo acierta 1 analogía en vez de 3. Con ventana 3 o más aparece `españa` entre los vecinos de `parís`; no hay mejora clara de 3 a 6 porque las frases miden 4.6 palabras de media.
 5. **Si la dimensión es muy pequeña o muy grande, los resultados empeoran.** Con 4 y 8 componentes no hay sitio para las relaciones, y con 64 a 256 no hay datos suficientes. La dimensión 32 es el mejor equilibrio.
 6. **Combinar valores que funcionan por separado no garantiza mejorar.**
 
