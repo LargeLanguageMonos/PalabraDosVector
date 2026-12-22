@@ -87,6 +87,7 @@ Se usa `Adam` y `CrossEntropyLoss`. La pérdida final de la configuración base 
 ```text
 PalabraDosVector/
 ├── word2vec.ipynb                    # Notebook principal con explicaciones y análisis
+├── word2vec_DEFENSA.ipynb            # Versión compacta para la defensa
 ├── data/
 │   └── dataset_word2vec.txt          # Dataset: 251 frases en español
 ├── img/
@@ -195,6 +196,7 @@ La sección 10 entrena 23 modelos y tarda unos 3-4 minutos.
 ## 📦 Entregables
 
 - **Código fuente y explicaciones:** [word2vec.ipynb](word2vec.ipynb).
+- **Versión compacta para la defensa:** [word2vec_DEFENSA.ipynb](word2vec_DEFENSA.ipynb).
 - **Informe de hallazgos:** README.
 
 ## 🛠️ Tecnologías utilizadas
